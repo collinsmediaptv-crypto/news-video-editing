@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Video Editing Training Registration</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+.hero{
+background:#0b3d91;
+color:white;
+padding:50px 20px;
+text-align:center;
+}
+.hero h1{
+font-size:2rem;
+margin-bottom:10px;
+}
+.hero p{
+max-width:800px;
+margin:auto;
+}
+.container{
+width:90%;
+max-width:900px;
+margin:30px auto;
+}
+.card{
+background:white;
+1
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+margin-bottom:25px;
+}
+h2{
+color:#0b3d91;
+margin-bottom:15px;
+}
+ul{
+padding-left:20px;
+}
+li{
+margin-bottom:8px;
+}
+.training-details{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+.detail{
+background:#eef4ff;
+padding:15px;
+border-radius:8px;
+}
+label{
+display:block;
+margin-top:15px;
+font-weight:bold;
+}
+input,
+select,
+textarea{
+width:100%;
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+margin-top:5px;
+}
+textarea{
+2
+resize:vertical;
+}
+button{
+width:100%;
+margin-top:20px;
+padding:14px;
+background:#0b3d91;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+button:hover{
+background:#072d6b;
+}
+#response{
+text-align:center;
+margin-top:15px;
+font-weight:bold;
+}
+.footer{
+text-align:center;
+padding:30px 20px;
+background:#0b3d91;
+color:white;
+}
+.footer p{
+margin:5px 0;
+}
+@media(max-width:600px){
+.hero h1{
+font-size:1.6rem;
+}
+}
+</style>
+</head>
+<body>
+<section class="hero">
+<h1>One-Month News Video Editing Training</h1>
+3
+<p>
+        Practical Skills for the Future of Journalism
+</p>
+</section>
+<div class="container">
+<div class="card">
+<h2>About the Training</h2>
+<p>
+            In today's world, news is no longer just written. It is filmed, 
+edited, and shared instantly.
+            The modern journalist must know how to tell stories visually.
+</p>
+<br>
+<p>
+            This is why news video editing has become an essential skill for 
+every journalist.
+            A journalist who can edit video can tell stories faster, clearer, 
+and more professionally.
+</p>
+<br>
+<p>
+            At the School of Media and Motion Arts, we provide practical 
+training in professional news video editing.
+</p>
+<br>
+<h2>You Will Learn How To:</h2>
+<ul>
+<li>Edit News Packages</li>
+<li>Arrange B-Roll Professionally</li>
+<li>Improve Sound Quality</li>
+<li>Add Captions and Graphics</li>
+<li>Create Engaging News Content for Television and Social Media</
+li>
+</ul>
+</div>
+<div class="card">
+<h2>Training Details</h2>
+4
+<div class="training-details">
+<div class="detail">
+<strong>Duration</strong><br>
+                July 1st – July 31st
+</div>
+<div class="detail">
+<strong>Days</strong><br>
+                Tuesday – Friday
+</div>
+<div class="detail">
+<strong>Time</strong><br>
+                5:30 PM
+</div>
+<div class="detail">
+<strong>Venue</strong><br>
+                Behind OIC School, Bonduma, Buea
+</div>
+<div class="detail">
+<strong>Mode</strong><br>
+                Onsite Only
+</div>
+</div>
+</div>
+<div class="card">
+<h2>Registration Form</h2>
+<form id="registrationForm">
+<label>Full Name</label>
+<input type="text" name="fullname" required>
+<label>Phone Number</label>
+<input type="tel" name="phone" required>
+<label>WhatsApp Number</label>
+<input type="tel" name="whatsapp">
+<label>Email Address</label>
+<input type="email" name="email">
+<label>Gender</label>
+<select name="gender" required>
+5
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+</select>
+<label>Age</label>
+<input type="number" name="age">
+<label>Occupation</label>
+<select name="occupation">
+<option value="">Select Occupation</option>
+<option>Student</option>
+<option>Journalist</option>
+<option>Media Worker</option>
+<option>Content Creator</option>
+<option>NGO Staff</option>
+<option>Other</option>
+</select>
+<label>Town / City</label>
+<input type="text" name="city">
+<label>How Did You Hear About This Training?</label>
+<select name="source">
+<option value="">Select Option</option>
+<option>Facebook</option>
+<option>WhatsApp</option>
+<option>Friend</option>
+<option>Radio</option>
+<option>Television</option>
+<option>School</option>
+<option>Other</option>
+</select>
+<label>Why Do You Want To Join This Training?</label>
+<textarea name="motivation" rows="4"></textarea>
+<button type="submit">Submit Registration</button>
+<div id="response"></div>
+</form>
+</div>
+</div>
+<footer class="footer">
+<h3>Registration & Inquiries</h3>
+6
+<p>WhatsApp: 689 56 44 64</p>
+<p>Call: 652 252 538</p>
+<p>School of Media and Motion Arts</p>
+<p>Practical Skills for the Future of Journalism</p>
+</footer>
+<script>
+const scriptURL = "https://script.google.com/macros/s/AKfycbxjBzx0IjJgk6ZSR9oYYn-s9R0W6hmeNCUIbe7Ic25PVTBTdOR55t1yqGKwkbvURbw__Q/exec";
+const form = document.getElementById("registrationForm");
+const response = document.getElementById("response");
+form.addEventListener("submit", function(e){
+e.preventDefault();
+response.innerHTML = "Submitting...";
+fetch(scriptURL,{
+method:"POST",
+body:new FormData(form)
+})
+.then(res => {
+response.style.color = "green";
+response.innerHTML =
+"Registration submitted successfully!";
+form.reset();
+})
+.catch(err => {
+});
+});
+</script>
+response.style.color = "red";
+response.innerHTML =
+"Submission failed. Please try again.";
+</body>
+</html>
+7
